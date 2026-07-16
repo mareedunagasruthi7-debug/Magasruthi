@@ -1,1 +1,1 @@
-# Magasruthi
+# Nagasruthi
